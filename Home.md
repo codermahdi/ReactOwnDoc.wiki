@@ -3,6 +3,6 @@
 `npm create vite@latest`
 * Give the project name
 * Choose JavaScript + SWC
+* The open with VS code 
 `code .`
-* The open with VS code
 
