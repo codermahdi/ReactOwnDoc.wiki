@@ -5,4 +5,6 @@
 * Choose JavaScript + SWC
 * The open with VS code 
 `code .`
+* Install npm from VS terminal - `npm i`
+* Run the project with `npm run dev`
 
