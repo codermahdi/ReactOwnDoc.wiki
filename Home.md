@@ -8,3 +8,6 @@
 * Install npm from VS terminal - `npm i`
 * Run the project with `npm run dev`
 
+**## Class Component, Import/Export, Rendering Component, Props, Using Date Method in React HTML tag**
+
+
