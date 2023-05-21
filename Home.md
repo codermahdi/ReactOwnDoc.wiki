@@ -21,6 +21,11 @@
 `@tailwind base;`
 `@tailwind components;`
 `@tailwind utilities;`
+* Create a folder ".vscode" in root directory and file under this "settings.json" & write the following object
+`{ "css.validate":flase, "tailwindCSS.emmetCompletions" : true }` This will help for codding
+* Create a property under package.json file `"scripts" : {"build" : "tailwindcss -i ./src/tailwind.css -o ./output/tailwind.css -W"}`
+* link a file in index.html `href="./output/tailwinds.css"` after running build command
+* run `npm run build`
 
 
 
