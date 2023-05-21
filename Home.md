@@ -11,7 +11,7 @@
 **## Class Component, Import/Export, Rendering Component, Props, Using Date Method in React HTML tag**
 **## Tailwind Installation and Guide line**
 ### Install Tailwind CLI
-## To Download Full Setup of Tailwind [Click Here](https://github.com/codermahdi/tailwind)
+# To Download Full Setup of Tailwind [Click Here](https://github.com/codermahdi/tailwind)
 * See `node -v` . If it is not in PC install
 `npm init -y`
 `npm i -D tailwindcss`
