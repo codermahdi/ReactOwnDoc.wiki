@@ -27,6 +27,7 @@
 * Create a property under package.json file `"scripts" : {"build" : "tailwindcss -i ./src/tailwind.css -o ./output/tailwind.css -W"}`
 * link a file in index.html `href="./output/tailwinds.css"` after running build command
 * run `npm run build`
+### Tailwind Utility-First Design Approach 
 
 
 
